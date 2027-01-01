@@ -1,0 +1,8 @@
+streamlit
+pydantic-ai
+pydantic
+python-dotenv
+httpx2
+tenacity
+langfuse
+pandas
